@@ -16,20 +16,6 @@
 </p>
 
 
-
-<h2 align="center">🚀 Featured Projects:</h2>
-
-<p align="center">
-  <a href="https://www.roblox.com/games/71960716611475/Tiny-Tails">
-    <img src="https://img.shields.io/badge/🏆_Tiny_Tails-Game_Jam_Winner-gold?style=for-the-badge&logo=roblox&logoColor=white" />
-  </a>
-  <br>
-  <sub><b>Role: Lead Scripter & Programmer 📜</b> (Scripting & Mechanics)</sub>
-  <br><br>
-</p>
-
-
-
 <h2 align="center">💻 Tech Stack:</h2>
 
 <p align="center">
@@ -45,9 +31,3 @@
 </p>
 
 <br>
-
-<h2 align="center">📊 GitHub Stats:</h2>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cloday000&theme=dark" alt="GitHub Stats" />
-</div>

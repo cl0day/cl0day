@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://x.com/cloday_"><img src="https://img.shields.io/badge/Twitter-black.svg?style=for-the-badge&logo=X&logoColor=white" /></a>
-  <a href="https://youtube.com/@cloday000"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@cl0day"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" /></a>
   <a href="https://ko-fi.com/cloday000" target="_blank"><img src="https://img.shields.io/badge/Ko--fi-%23F16061.svg?style=for-the-badge&logo=ko-fi&logoColor=white" /></a>
 </p>
 

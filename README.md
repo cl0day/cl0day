@@ -1,5 +1,4 @@
 <div align="center">
-  <!-- Hareketli Başlık -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Cloday!+%F0%9F%91%8B;Game+Scripter+%26+Mod+Developer+%F0%9F%8E%AE;Passionate+Programmer+from+T%C3%BCrkiye+%F0%9F%87%B9%F0%9F%87%B7" alt="Typing SVG" />
   </a>
@@ -8,7 +7,6 @@
     <b>Lead Scripter & Gameplay Programmer</b> specializing in Roblox (Luau), Project Zomboid (Lua) modding, and desktop automation tools.
   </p>
 
-  <!-- Sosyal Medya Rozetleri -->
   <p align="center">
     <a href="https://clodayinfo.vercel.app/" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Website"/>
@@ -29,10 +27,7 @@
 
 ### ⚡ About Me
 
-- 🎮 **Game Development:** Building multiplayer mechanics, combat systems, and asymmetrical horror games in **Roblox Studio (Luau)** (including 1st place Game Jam winner *Tiny Tails* as Lead Scripter).
-- 🧟 **Modding:** Creating custom gameplay and survival mods for **Project Zomboid (Lua)** such as *Empty Can Decoy* & *Last Chance Save*, plus **Minecraft Fabric (Java)** mods.
-- 🛠️ **Tools & Web:** Developing Windows automation utilities with **PowerShell** (*SnapKey*), Discord bots with **Node.js**, and clean web portfolios.
-- 🌱 **Currently Exploring:** Advanced game physics, custom UI panels, and cyber security fundamentals.
+Hi, I'm Cloday — a young software developer with nearly five years of hands-on experience. I love building fresh things with technology and turning what I learn into real, working projects. To me, software is more than just writing code; it's a way to shape ideas into practical solutions. I'm always eager to pick up new tools, sharpen my problem-solving skills, and dive into game development and creative builds.
 
 <br/>
 

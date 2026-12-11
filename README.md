@@ -10,7 +10,7 @@
 
   <!-- Sosyal Medya Rozetleri -->
   <p align="center">
-    <a href="https://SENIN-WEBSITEN.vercel.app" target="_blank">
+    <a href="https://clodayinfo.vercel.app/" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Website"/>
     </a>
     <a href="https://x.com/cloday_" target="_blank">
